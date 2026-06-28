@@ -10,13 +10,11 @@ The guide draws on Adhyāya 2, 3, 5, 6, 12, and the *Gītārtha-saṅgraha-rak�
 
 ## Two-phase workflow — read before you edit
 
-This project has two distinct phases that must not be merged in a single invocation:
+This project has two distinct phases that must not be merged in a single invocation. Model selection is handled by the scripts; do not recommend model switches.
 
-**Phase 1 — Extraction** (reading new source chapters, identifying what is genuinely new, producing an extraction plan): when asked to work on a new chapter, read the source files fully, then produce an extraction plan for user review. **Do not begin editing the document until the extraction plan has been explicitly approved.** When starting an extraction task, say: "This is an extraction task — consider running this on Opus with extended thinking (`./read.sh`)."
+**Phase 1 — Extraction** (`./read.sh`): read the source files in full, then produce an extraction plan for user review. State the plan and wait. **Do not edit `the-practice-of-meditation.md` until the extraction plan has been explicitly approved by the user.**
 
-**Phase 2 — Editing** (str_replace operations, updating the bare procedure, Part E additions): proceed once extraction plan is approved. Sonnet is sufficient here (`./edit.sh`).
-
-The scripts `read.sh` and `edit.sh` in the project root invoke the appropriate model for each phase.
+**Phase 2 — Editing** (`./edit.sh`): execute the approved extraction plan against `the-practice-of-meditation.md` using `str_replace`. Do not re-read source files or produce a new plan; work from the approved plan only.
 
 ---
 
