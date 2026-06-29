@@ -5,15 +5,15 @@
 
 *Reference key: **G** = Gītā verse · **Bh** = Rāmānuja's bhāṣya · **TC** = Tātparyacandrikā · **GS** = Gītārtha-saṅgraha · **VP** = Viṣṇu Purāṇa · **BS** = Brahmasūtra (the last three cited within the commentaries).*
 
-**Two words on usage.** (1) *self* (lowercase) = the **individual self** (jīvātman), which is what is *beheld* in this practice; *Self* (capital) is used only where the commentary reads ātman as the Supreme Self (Paramātman). The **Lord** (Bhagavān, "Me", matparaḥ) is the *support* the mind rests on and the *ultimate end* — distinct from the self that is beheld. (2) Where "brahman" appears in this material it ordinarily means the **self in its true nature** and the bliss of beholding it — not the Lord. At 5.10 it means *prakṛti*. At 12.8 "mayi" is unambiguously the Lord. At 13.12–18 "brahman" again = the self in its true boundless nature (*bṛhattva*). Note: at 13.22, *maheśvara*, *paramātmā*, and *puruṣaḥ paraḥ* are applied to the individual self *relative to its own body* (āpekṣika) — they are not titles for the Lord and must not be capitalized. At 14.27 "brahman" = the liberated self (*amṛtam avyayam*), with the Lord as its *pratiṣṭhā* (foundation/support) — keep "brahman" lowercase and "Lord" for *pratiṣṭhā* here.
+**Two words on usage.** (1) *self* (lowercase) = the **individual self** (jīvātman), which is what is *beheld* in this practice; *Self* (capital) is used only where the commentary reads ātman as the Supreme Self (Paramātman). The **Lord** (Bhagavān, "Me", matparaḥ) is the *support* the mind rests on and the *ultimate end* — distinct from the self that is beheld. (2) Where "brahman" appears in this material it ordinarily means the **self in its true nature** and the bliss of beholding it — not the Lord. At specific verses (5.10, 12.8, 13.22, 14.27) the word shifts meaning; notes appear in context where this matters.
 
 ---
 
-# Part A — Orientation (settled before you sit)
+# Part A — Orientation (settled before you meditate)
 
 ## A1. The conviction to begin from — and your one instrument, the mind
 
-Nothing in the sitting works without two prior settlements: that the self is eternal and other than the body, and that the mind holds one undivided aim. And the whole battle runs through a single instrument — your own mind, which is friend or enemy depending on whether it is turned toward the self or toward objects.
+Nothing in the practice works without two prior settlements: that the self is eternal and other than the body, and that the mind holds one undivided aim. And the whole battle runs through a single instrument — your own mind, which is friend or enemy depending on whether it is turned toward the self or toward objects.
 
 | Practice | Sanskrit phrase & reference |
 |---|---|
@@ -27,13 +27,13 @@ The single most important orientation: the mind is given two objects that are **
 
 | Practice | Sanskrit phrase & reference |
 |---|---|
-| **The proximate end:** the immediate goal of the first-hexad discipline is *beholding the self* — its true nature, distinct from prakṛti. | `mana ātmany avasthāpayati` (Bh 2.58); `ātmāvalokana` / `ātmadarśana` (Bh 2.60–61, 6.10) |
-| **The self that is beheld** — its true nature now made explicit: boundless awareness contracted by the body to its boundaries (its true nature, "brahman," is unbounded: *bṛhattva* = *jñānasya saṅkocarahitam*); a pure form of knowledge, self-luminous (*jñānaikākāra*); located in the heart by its own form (*hṛdi svarūpeṇāvasthānam*), present elsewhere in the body by the spread of its illuminating knowledge. The body is "the field" (*kṣetra*); the self is its "knower" (*kṣetrajña*) — related as an object is known to its knower, as a pot is known: "I know this body," not "I am this body." Even ordinary speech confirms the distinction: "my body," "my head" show an "I" already felt as separate from what it calls mine. | `bṛhattva = jñānasya saṅkocarahitam` (Bh/TC 13.13); `jñānaikākāra` (Bh 13.13); `hṛdi svarūpeṇāvasthānam` (Bh 13.17); `kṣetrajño'pi tathā viddhi` (G 13.2); `vedyatayā śarīram` (TC 13.2) |
-| **The ultimate end:** the Lord — to whom this practice leads via self-vision and the supreme bhakti that arises from it. The practitioner who worships the Lord with the whole mind immersed in Him is the *yuktatama*, the most yoked, and is reached first. | `mayyāveśya mano ye māṃ nityayuktā upāsate … te me yuktatatamā matāḥ` (G 12.2); `mā prāpnuvanti` (G 12.4); `māṃ prāptum` (G 12.9) |
+| **Aim first at beholding the self** — its true nature, distinct from prakṛti — as the proximate goal of the first-hexad discipline. | `mana ātmany avasthāpayati` (Bh 2.58); `ātmāvalokana` / `ātmadarśana` (Bh 2.60–61, 6.10) |
+| **Know what the self is that you are to behold:** boundless awareness contracted by the body to its boundaries (its true nature, "brahman," is unbounded: *bṛhattva* = *jñānasya saṅkocarahitam*); a pure form of knowledge, self-luminous (*jñānaikākāra*); located in the heart by its own form (*hṛdi svarūpeṇāvasthānam*), present elsewhere in the body by the spread of its illuminating knowledge. Hold the body as "the field" (*kṣetra*) and the self as its "knower" (*kṣetrajña*) — related as an object is known to its knower: "I know this body," not "I am this body." Even ordinary speech confirms the distinction: "my body," "my head" show an "I" already felt as separate from what it calls mine. | `bṛhattva = jñānasya saṅkocarahitam` (Bh/TC 13.13); `jñānaikākāra` (Bh 13.13); `hṛdi svarūpeṇāvasthānam` (Bh 13.17); `kṣetrajño'pi tathā viddhi` (G 13.2); `vedyatayā śarīram` (TC 13.2) |
+| **Keep the Lord as the ultimate end** — to whom this practice leads via self-vision and the supreme bhakti that arises from it. Worship Him with the whole mind immersed in Him; the practitioner who does so is the *yuktatama*, the most yoked, and is reached first. | `mayyāveśya mano ye māṃ nityayuktā upāsate … te me yuktatatamā matāḥ` (G 12.2); `mā prāpnuvanti` (G 12.4); `māṃ prāptum` (G 12.9) |
 | **The support:** set the mind on the Lord — the *auspicious support* (śubhāśraya) of the mind — the supreme Brahman, Puruṣottama, possessed of the divine auspicious form; sit with the mind entered into Him, intent on Him. | `mayi parasmin brahmaṇi puruṣottame manasaḥ śubhāśraye sadā ātmānaṃ manaḥ yuñjan` (Bh 6.15); `divya-maṅgala-vigraha-viśiṣṭatvam apy abhipretam` (TC 6.15); `maccitto yukta āsīta matparaḥ` (G 6.14) |
-| **Why the support must be the Lord, not the bare self:** "auspicious" (śubha) rules out lesser supports; "support" (āśraya) deliberately rules out the *bare purified self-nature* as the resting-support — the unpurified mind cannot yet hold it. | `śubhaśabdena hiraṇyagarbhādeḥ, āśrayaśabdena pariśuddhātmasvarūpasya ca vyavacchedaḥ` (TC 2.61) |
-| **Discrimination alone cannot cross the guṇas** — why bhakti toward the Lord is the operative means, not just knowledge. Discriminative analysis of prakṛti from self, however thorough, will not by itself cross the guṇas, because the mind is overpowered by beginningless contrary habit (*anādi-kāla-pravṛtti-viparīta-vāsanā*). What actually crosses them is unswerving (*avyabhicāreṇa*) bhakti-yoga directed toward the Lord — the one of true resolve (*satya-saṅkalpa*), supremely compassionate (*parama-kāruṇika*), the ocean of parental love toward those who take refuge. This is decisive support for the "rest on the Lord" position: discrimination purifies the mind, but it is bhakti toward Him that removes the guṇa-bind. | `prakṛty-ātma-viveka-anusandhāna-mātreṇa na guṇātyayaḥ … anādi-kāla-pravṛtti-viparīta-vāsanā-bādhyatvāt` (Bh 14.26); `māṃ ca yo'vyabhicāreṇa bhaktiyogena sevate` (G 14.26); `ekānta-bhagavat-prapatty-eka-upāyatā` (TC 14.27) |
-| **The Lord is also the one worshipped** — the friend of all beings, rescuer from the ocean of saṃsāra; this is what makes the whole undertaking light. | `madārādhanarūpaḥ karmayogaḥ` (Bh 5.29); `suhṛdaṃ sarvabhūtānāṃ … māṃ` (G 5.29); `teṣām ahaṃ samuddhartā mṛtyusaṃsārasāgarāt / bhavāmi na cirāt pārtha` (G 12.7) |
+| **Understand why the support must be the Lord, not the bare self:** "auspicious" (śubha) rules out lesser supports; "support" (āśraya) deliberately rules out the *bare purified self-nature* as the resting-support — the unpurified mind cannot yet hold it. Rest on the Lord as the means by which the mind is purified enough to behold the self. | `śubhaśabdena hiraṇyagarbhādeḥ, āśrayaśabdena pariśuddhātmasvarūpasya ca vyavacchedaḥ` (TC 2.61) |
+| **Do not rely on discriminative analysis alone to cross the guṇas.** Discriminative analysis of prakṛti from self, however thorough, will not by itself cross the guṇas, because the mind is overpowered by beginningless contrary habit (*anādi-kāla-pravṛtti-viparīta-vāsanā*). What actually crosses them is unswerving bhakti-yoga directed toward the Lord. Discrimination purifies the mind; bhakti toward Him removes the guṇa-bind. | `prakṛty-ātma-viveka-anusandhāna-mātreṇa na guṇātyayaḥ … anādi-kāla-pravṛtti-viparīta-vāsanā-bādhyatvāt` (Bh 14.26); `māṃ ca yo'vyabhicāreṇa bhaktiyogena sevate` (G 14.26); `ekānta-bhagavat-prapatty-eka-upāyatā` (TC 14.27) |
+| **Hold the Lord as the one worshipped** throughout — the friend of all beings, rescuer from the ocean of saṃsāra. This is what makes the whole undertaking light: the effort is offered to Him who will carry the practitioner across. | `madārādhanarūpaḥ karmayogaḥ` (Bh 5.29); `suhṛdaṃ sarvabhūtānāṃ … māṃ` (G 5.29); `teṣām ahaṃ samuddhartā mṛtyusaṃsārasāgarāt / bhavāmi na cirāt pārtha` (G 12.7) |
 
 ## A3. Where to begin — and how to know you're ready
 
@@ -45,7 +45,7 @@ The first question for any practitioner is not "how do I meditate?" but "what ki
 | Do your prescribed duties without grasping at their fruit, equal in success and failure, as the Lord's worship — not for yourself. This is the entire method of karmayoga in brief. | `karmaṇy evādhikāras te mā phaleṣu kadācana` (G 2.47); `samatvaṃ yoga ucyate` (G 2.48); `madārādhanarūpaḥ karmayogaḥ` (Bh 5.29) |
 | Keep doing karmayoga until self-vision is reached — it is the repeated practice of non-attachment to objects, which gradually purifies the mind. You are "mounted" on yoga when you cling neither to objects nor to actions. | `viṣayānanuṣaṅgābhyāsarūpaḥ karmayoga eva yoganiṣpattikāraṇam` (Bh 6.4); `sarvasaṅkalpasaṃnyāsī yogārūḍhas tadocyate` (G 6.4) |
 | **Not advised — false practice (mithyācāra):** restraining the action-organs externally while the mind continues dwelling on sense-objects is explicitly called false practice — the person whose sins are not yet destroyed and inner instrument not yet conquered goes to ruin this way. Attempting to sit and meditate without adequate karmayoga preparation produces this. | `karmendriyāṇi saṃyamya ya āste manasā smaran / indriyārthān vimūḍhātmā mithyācāraḥ sa ucyate` (G 3.6); `aviniṣṭapāpatayā ajitāntaḥkaraṇaḥ … viparīto vinaṣṭo bhavati` (Bh 3.6) |
-| **When you are ready to sit (the entry floor):** mind not convulsed by dualities (cold/heat, pleasure/pain, honour/dishonour), outer senses quiet enough. This is the state *fit for beginning yoga* — not the summit, just the floor. No more is required to start. | `yogārambhayogyā avasthā ucyate` (Bh 6.7); `jitātmanaḥ praśāntasya … samāhitaḥ` (G 6.7) |
+| **When you are ready to meditate (the entry floor):** mind not convulsed by dualities (cold/heat, pleasure/pain, honour/dishonour), outer senses quiet enough. This is the state *fit for beginning yoga* — not the summit, just the floor. No more is required to start. | `yogārambhayogyā avasthā ucyate` (Bh 6.7); `jitātmanaḥ praśāntasya … samāhitaḥ` (G 6.7) |
 | **The ideal readiness** — senses conquered, satisfied in the self's twofold knowledge, unshaken (kūṭastha), even-minded toward friend and foe — is not a gate before you begin but a picture of what the practice is building in you. Recognise it when it arrives as a waypost. | `jñānavijñānatṛptātmā kūṭastho vijitendriyaḥ … samaloṣṭāśmakāñcanaḥ` (G 6.8–9); `yogābhyāsārhātve viśiṣyate` (TC 6.9) |
 | **The attitude in which to begin:** firm resolve and a *glad, undejected* heart. Not mature equanimity — just the conviction that the goal is real and worth the effort. | `sa niścayena yoktavyo yogo'nirviṇṇacetasā` (G 6.23); `hṛṣṭacetasā` (Bh 6.23) |
 | **Four routes — locate yourself on the fitness ladder (ch. 13):** (1) *Seated meditation* (*dhyāna*) — for those capable of direct inward self-sight; (2) *Jñānayoga* — for those who can sustain discrimination of self from field but not yet silent inner sight; (3) *Karmayoga* — for those whose minds are still pulled by objects (almost all beginners); (4) *Faithful hearing* (*śravaṇa*) of this teaching — for those who cannot yet access any of the above. None is an independent means; each opens into the next. **Even the lowest — hearing the teaching with faith and following it — crosses death.** Locate yourself on this ladder without pretension; the teacher-approach (*ācāryopāsana*, see B6) is the entry to the hearing that the lowest rung requires. | `dhyānenātmani paśyanti kecid ātmānam ātmanā / anye sāṅkhyena yogena karmayogena cāpare / anye tv evam ajānantaḥ śrutvānyebhya upāsate / te'pi cātitarante eva mṛtyuṃ śrutiparāyaṇāḥ` (G 13.24–25); `na kaścid upāyo'nyaḥ svātantryeṇa` (Bh 13.25) |
@@ -62,20 +62,20 @@ This is where almost all practitioners begin. The mind is too habituated to obje
 
 **Karmayoga does not itself produce self-vision.** What it produces is a purified inner instrument (`nirmalāntaḥkaraṇa`) — a mind freed from the gross pull of accumulated past karma, calm enough to undertake seated meditation. Self-vision is then the fruit of that *seated* meditation (ātmadhyāna, described in Parts C and C6), which karmayoga makes possible. The sequence is: karmayoga → purified mind → ātmadhyāna → self-vision → bhakti. None of these steps is skippable, and none happens passively: "when the mind, purified by the practice of non-attached action, stands unmoving, *then* you will attain yoga, which is the beholding of the self" (`asaṅgakarmānuṣṭhānena nirmalīkṛte manasi yadā niścalā sthāsyati tadā yogam ātmāvalokanam avāpsyasi`, Bh 2.53). The "then" is causal, not incidental.
 
-| | Sanskrit phrase & reference |
+| Practice | Sanskrit phrase & reference |
 |---|---|
 | Offer all actions to the Lord with the knowledge that He is the antaryāmin directing all from within; act without desire for fruit, without "mine," free from the inner fever of karmic consequence. | `mayi sarvāṇi karmāṇi sannyasyādhyātmacetasā … vigataijvaraḥ` (G 3.30); `sarvakarmaphalatyāgaṃ tataḥ kuru yatātmavān` (G 12.11) |
 | Karmayoga purifies the mind; ātmadhyāna (the seated meditation of Parts C–C6) then produces self-vision; from self-vision, supreme bhakti arises spontaneously — with no further effort required. | `asaṅgakarmānuṣṭhānena nirmalīkṛte manasi … ātmāvalokanam avāpsyasi` (Bh 2.53); `ātmadhyānena … pratyagātmani sākṣātkṛte sati mayi parā bhaktiḥ svayam evotpadyate` (Bh 12.11) |
 
-**If even the basic sitting feels out of reach — the inner sub-ladder (G 12.12):**
+**If even the basic meditation feels out of reach — the inner sub-ladder (G 12.12):**
 
-If ātmadhyāna itself seems too difficult because the mind is not yet calm enough, know that karmayoga's fruit-renunciation produces peace directly, and from peace the sitting becomes accessible:
+If ātmadhyāna itself seems too difficult because the mind is not yet calm enough, know that karmayoga's fruit-renunciation produces peace directly, and from peace the meditation becomes accessible:
 
 > Renounce the fruit of action → **peace of mind arises immediately** → from peace, ātmadhyāna becomes possible → from ātmadhyāna, self-vision → from self-vision, bhakti.
 
 Begin simply by renouncing the fruit. Peace follows as a direct consequence, and the rest follows from peace.
 
-| | Sanskrit phrase & reference |
+| Practice | Sanskrit phrase & reference |
 |---|---|
 | Fruit-renouncing action → peace → dhyāna → self-vision → bhakti | `śreyo hi jñānam abhyāsāj jñānād dhyānaṃ viśiṣyate / dhyānāt karmaphalatyāgaḥ tyāgāc chāntir anantaram` (G 12.12); `śānte manasi ātmadhyānaṃ saṃpatsyate, dhyānāc ca tadāparokṣyam, tadāparokṣyāt parā bhaktiḥ` (Bh 12.12) |
 
@@ -89,7 +89,7 @@ At some point in karmayoga practice, you may find you can approach works directl
 
 Building and tending His shrine; lighting lamps; cleaning; decorating with flowers; conducting worship; reciting His names (*nāmasaṃkīrtana*); circumambulation; praise; prostration. Perform these with surpassing love (`atyarthapriyatā`) — they are described as *prāpyasamāni*, "like the goal itself." This is the sprouting stage of bhakti (`bhaktiyogāṅkurarūpam`). Through sustained, loving performance of these works, loving remembrance of the Lord's qualities arises naturally.
 
-| | Sanskrit phrase & reference |
+| Practice | Sanskrit phrase & reference |
 |---|---|
 | The works: building and tending His shrine (*ālayaniramṇa*), tending gardens, lighting lamps, cleaning, decorating with flowers, conducting worship, reciting His names, circumambulation, praise, prostration — done with surpassing love, no other aim. | `matkarmaparo bhava / madartham api karmāṇi kurvan siddhim avāpsyasi` (G 12.10); `atyarthapriyatvena` (Bh 12.10); `bhaktiyogāṅkurarūpam` (TC 12.11) |
 
@@ -109,36 +109,30 @@ Both routes arrive at the same Level 2.
 
 Repeated contemplation of the Lord's inexhaustible qualities — beauty, friendliness, compassion, sweetness, depth, generosity, power, omniscience, freedom from every defect, being the cause of all. Contemplating each quality individually draws the mind to the Lord. The **love** thus produced stabilises the mind far more effectively than any mechanical repetition. This is the rung immediately below direct immersion.
 
-| | Sanskrit phrase & reference |
+| Practice | Sanskrit phrase & reference |
 |---|---|
 | Repeated loving remembrance of the Lord's qualities, producing love that stabilises the mind; not mechanical repetition but quality-by-quality contemplation. | `abhyāsayogena tato mām icchāptum` (G 12.9); `niratiśayapremagarbasṃṛtyabhyāsayogena sthiraṃ cittasamādhānaṃ labdhvā` (Bh 12.9); `mādguṇānusandhānakṛtaprema` (TC 12.9) |
 | Qualities to contemplate: beauty, friendliness, compassion, sweetness, depth, generosity, courage, power, omniscience, truthful will, being the cause of all, freedom from every defect. | `anavadhikātiśayasaundarya-sauśīlya-sauharḍa-vātsalya-kāruṇya-mādhurya-gāmbhīrya-audārya-śaurya-vīrya-parākrama-sārvaijñya-satyakāmatva-nikhilaheyapratyānīkatva` (Bh 12.9) |
 
 ---
 
-### ↑
+### ↑ Toward direct immersion
 
 ### Level 1 — Direct immersion in the Lord
 
 The mind fixed only on the Lord as the supreme to be attained; the intellect established in the firm conviction that He alone is the goal. After such determination and immersion, you dwell in Him — without doubt, without delay. The Lord Himself lifts you from the ocean of saṃsāra swiftly. Those who practise this — steadily, with supreme faith, taking the Lord as supreme — are *atīva priya*, exceedingly dear to the Lord.
 
-| | Sanskrit phrase & reference |
+| Practice | Sanskrit phrase & reference |
 |---|---|
 | Fix the mind only on the Lord; direct the intellect toward Him as the supreme to be attained. You will dwell in Him immediately after such determination. | `mayy eva mana ādhatsva mayi buddhiṃ niveśaya / nivasiṣyasi mayy eva ata ūrdhvaṃ na saṃśayaḥ` (G 12.8); `adhyavasāyapūrvakamanoniṃveśanānantaram eva mayi nivasiṣyasi` (Bh 12.8) |
 | The Lord saves those whose minds are immersed in Him from saṃsāra swiftly. | `teṣām ahaṃ samuddhartā mṛtyusaṃsārasāgarāt / bhavāmi na cirāt pārtha mayy āveśitacetasām` (G 12.7) |
 | Those who practise this "righteous nectar" with steady faith, taking the Lord as supreme — they are exceedingly dear to Him. | `ye tu dharmyāmṛtam idaṃ yathoktaṃ paryupāsate / śraddadhānā matparamā bhaktās te'tīva me priyāḥ` (G 12.20) |
 
----
-
-**Not advised throughout:** do not attempt a level whose inner quality is not genuinely present. Abhyāsa done without love is "harsh and dry" — like trying to taste a bitter unripe fruit when ripe ones are at hand. Better to do the foundation genuinely than to reach for a level above your current capacity.
-
-| | Sanskrit phrase & reference |
-|---|---|
-| Attempting a higher level without its inner quality produces no fruit. | `atyarthaprītiviraḥtāt karkaśarūpāt smṛtyabhyāsāt … hittatve viśiṣyate` (Bh 12.12); `anādhikāriṇā kriyamāṇaḥ … virasa eva syāt` (TC 12.12) |
+| **Not advised — attempting a level above your genuine capacity:** abhyāsa done without love is "harsh and dry" — like trying to taste a bitter unripe fruit when ripe ones are at hand. Better to do the Foundation genuinely than to reach for a level above your current capacity. Attempting a higher level without its inner quality produces no fruit. | `atyarthaprītiviraḥtāt karkaśarūpāt smṛtyabhyāsāt … hittatve viśiṣyate` (Bh 12.12); `anādhikāriṇā kriyamāṇaḥ … virasa eva syāt` (TC 12.12) |
 
 ---
 
-# Part B — The continuous inner discipline (carried in all action *and* all sitting)
+# Part B — The continuous inner discipline (carried in all action *and* all contemplation)
 
 ## B1. Hold non-doership under every act
 
@@ -174,14 +168,16 @@ Craving releases its grip only when *both* are seen: that the self is sweeter th
 
 ## B3. Equal vision, and well-wishing as its intimate aid
 
+Equal vision is not a philosophical stance: the one whose vision is uneven drowns in saṃsāra, while the one who sees equally does not harm the self by the self and reaches the supreme goal. This section holds the practices that cultivate and protect that vision.
+
 | Practice | Sanskrit phrase & reference |
 |---|---|
 | See the self as **one in form** (knowledge alone) across utterly disparate beings — a man of knowledge-and-humility, a mere brahmin, a cow, an elephant, a dog, an outcaste — the disparity belonging to prakṛti, never to the self; and keep the mind established in this sameness. | `vidyāvinayasampanne brāhmaṇe gavi hastini / śuni caiva śvapāke ca paṇḍitāḥ samadarśinaḥ` (G 5.18); the first two are *separate* referents (`padadvayaṃ na samānādhikaraṇam` → `kevalabrāhmaṇe`, TC/Bh 5.18); `viṣamākāras tu prakṛteḥ, nātmanaḥ` (Bh 5.18); `sāmye sthitaṃ manaḥ` (G 5.19) |
 | Delight in the **welfare of all beings** — a *most intimate aid* to equal vision, grounded in "do not do to others what is adverse to yourself," the mind restrained in the self alone. | `sarvabhūtahite ratāḥ` (G 5.25); `ātmanaḥ pratikūlāni pareṣāṃ na samācaret` (TC 5.25); `ātmany eva niyamitamanasaḥ` (Bh 5.25) |
 | **Holding the one-knower contemplation (ch. 13):** see the single knower equally present in all bodies — as the same Ganga-water stands in different pots, or as milk from cows of different colors is uniformly white, selves are uniform as knowers though their bodies, conditions, and species differ. The disparity belongs entirely to the field; the knower is the same in the learned and the humble, the cow and the elephant, the dog and the outcaste. Hold this seeing actively — not as an abstract doctrine but as a sustained look. | `kṣetrajñaṃ cāpi māṃ viddhi sarvakṣetreṣu` (G 13.2); Ganga-water-in-pots image and milk-of-many-colored-cows image: `kṣetriṇaḥ sāmyam eva` (Bh 13.28) |
-| **The stakes of equal vision:** the one who sees equally in all beings does not harm the self by the self — and thereby reaches the supreme goal. The one whose vision is uneven drowns in saṃsāra. Equal vision is not merely an ethical posture; it is the protection of the practice itself. | `samaṃ paśyan hi sarvatra samavasthitam īśvaram / na hinasty ātmanātmānaṃ tato yāti parāṃ gatim` (G 13.29) |
+| **Hold equal vision as a protection of the practice itself, not merely an ethical posture:** the one who sees equally in all beings does not harm the self by the self and reaches the supreme goal; the one whose vision is uneven drowns in saṃsāra. | `samaṃ paśyan hi sarvatra samavasthitam īśvaram / na hinasty ātmanātmānaṃ tato yāti parāṃ gatim` (G 13.29) |
 | **Discrimination move — attribute all change to the field** (*prakṛti*): when you notice change, multiplicity, or apparent modification of "me" — hunger, fear, ageing, disease, death — attribute it to the field (the body-sense complex), never to the knower. The self neither acts nor is tainted by what happens in the field; all variety and change are the field's work. When this seeing is steady, the self is known as brahman — its boundless nature. | `yadā bhūtapṛthagbhāvam ekastham anupaśyati / tata eva ca vistāraṃ brahma saṃpadyate tadā` (G 13.31); `na karoti na lipyate` (G 13.31) |
-| **Discrimination move — the space-like self and the sun-image:** the self pervades the body as space pervades a jar — uncontained and untainted though conjoined; when the jar breaks, the space is not broken. And as a single sun illumines the whole room, so the one knowing-self illumines the whole body head-to-foot: it is therefore *other* than the body it illumines, not reducible to any part of it. Use these images as active contemplation-moves in the sitting. | `yathā sarvagataṃ saukṣmyād ākāśaṃ nopalipyate / sarvatrāvasthito dehe tathātmā nopalipyate` (G 13.32); `yathā prakāśayaty ekaḥ kṛtsnaṃ lokam imaṃ raviḥ / kṣetraṃ kṣetrī tathā kṛtsnaṃ prakāśayati bhārata` (G 13.34); space-like untaintedness: Bh/TC 13.32–33 |
+| **Discrimination move — the space-like self and the sun-image:** the self pervades the body as space pervades a jar — uncontained and untainted though conjoined; when the jar breaks, the space is not broken. And as a single sun illumines the whole room, so the one knowing-self illumines the whole body head-to-foot: it is therefore *other* than the body it illumines, not reducible to any part of it. Use these images as active contemplation-moves in the meditation. | `yathā sarvagataṃ saukṣmyād ākāśaṃ nopalipyate / sarvatrāvasthito dehe tathātmā nopalipyate` (G 13.32); `yathā prakāśayaty ekaḥ kṛtsnaṃ lokam imaṃ raviḥ / kṣetraṃ kṣetrī tathā kṛtsnaṃ prakāśayati bhārata` (G 13.34); space-like untaintedness: Bh/TC 13.32–33 |
 
 ## B4. The enemy: kāma, and its four stations
 
@@ -193,17 +189,17 @@ What is distinctive and practically important is that desire does not simply res
 |---|---|
 | The enemy is **desire** (*kāma*) — born of rajas from past karma — the eternal opponent of self-knowledge. When its path is blocked, it becomes **anger** (*krodha*), which drives to harm. Both are the same force in different modes. | `kāma eṣa krodha eṣa rajoguna-samudbhavaḥ / mahāśano mahāpāpmā viddhy enam iha vairiṇam` (G 3.37); `eṣa eva pratihatagatir … krodhārūpeṇa pariṇataḥ` (Bh 3.37) |
 | Three degrees of covering: *smoke over fire* (obscures but doesn't extinguish — removable), *dirt on a mirror* (thicker, requires more effort), *membrane around an embryo* (most enveloping — the most deeply conditioned). Recognise which degree you are working against. | `dhūmenāvriyate vahnir yathādarśo malena ca / yatholbenāvṛto garbhas tathā tenedam āvṛtam` (G 3.38) |
-| **Level 1 — the senses** are the first and most obvious station of desire, pulling toward objects at the point of contact. Self-knowledge cannot arise while the senses are outwardly engaged. | `indriyāṇi mano buddhir asyādhiṣṭhānam ucyate` (G 3.40); `yata indriyeṣu viṣayavyāpṛteṣu ātmani jñānaṃ na pravartate` (Bh 3.42) |
-| **Level 2 — the mind** is subtler: even when the senses are withdrawn, if the mind continues dwelling on objects, self-knowledge cannot arise. This is why mere external restraint is never enough — the fight must move inward. | `indriyeṣu uparateṣv api manasi viṣayapraṇave ātmajñānaṃ na saṃbhavati` (Bh 3.42) |
-| **Level 3 — the discriminating intellect** (*buddhi*): even when the mind is quieted from its other activities, if it continues making wrong judgments (seeing the non-self as self, the worthless as worthy), knowledge is blocked. | `manasi vṛttyantaravaimukhye'pi vipārītādhyavasāyapravṛttau satyāṃ jñānaṃ na pravartate` (Bh 3.42) |
-| **Level 4 — desire itself** (*kāma*), beyond the discriminating intellect: even when senses, mind, and discriminating intellect are quieted, desire (born of rajas from past karma) persists as the root, and from that root it can re-engage all three. This is the primary enemy. | `yo buddheḥ paratastu saḥ` (G 3.42) = kāma itself (TC 3.42); `rājassamudbhava iti prācīnakarmunmiṣitarajodūṣitamanomātrasamudbhava` (TC 3.42) |
+| **Level 1 — the senses:** recognise this as desire's first and most obvious station, pulling toward objects at the point of contact. While the senses are outwardly engaged, self-knowledge cannot arise — address them first, at the very beginning of the path. | `indriyāṇi mano buddhir asyādhiṣṭhānam ucyate` (G 3.40); `yata indriyeṣu viṣayavyāpṛteṣu ātmani jñānaṃ na pravartate` (Bh 3.42) |
+| **Level 2 — the mind:** when the senses are withdrawn and the mind still dwells on objects, take the fight inward. External restraint alone has reached its limit; address the mind directly. | `indriyeṣu uparateṣv api manasi viṣayapraṇave ātmajñānaṃ na saṃbhavati` (Bh 3.42) |
+| **Level 3 — the discriminating intellect** (*buddhi*): when senses and mind are quieted and knowledge is still blocked, address the buddhi's wrong judgments — it is still seeing the non-self as self, the worthless as worthy. Correct the judgment. | `manasi vṛttyantaravaimukhye'pi vipārītādhyavasāyapravṛttau satyāṃ jñānaṃ na pravartate` (Bh 3.42) |
+| **Level 4 — desire itself** (*kāma*), beyond the discriminating intellect: when senses, mind, and buddhi are all quieted and desire still re-emerges from the root, recognise it as kāma itself — born of rajas from past karma, the primary enemy. Place the mind in karmayoga and continue steadily. | `yo buddheḥ paratastu saḥ` (G 3.42) = kāma itself (TC 3.42); `rājassamudbhava iti prācīnakarmunmiṣitarajodūṣitamanomātrasamudbhava` (TC 3.42) |
 | **The method — start with the senses first**, at the very beginning of the practice path (`ādau`): restrain them through karmayoga. Then work progressively inward. | `tasmāt tvam indriyāṇy ādau niyamya … pāpmānaṃ prajahi` (G 3.41); `ādau — mokṣopāyārambhasamaye` (TC 3.41) |
 | **Knowing desire runs deeper than the discriminating intellect** (*buddhi*), steady the mind (*ātmānam*) by the discriminating intellect (*ātmanā*) and **place it in karmayoga** — this is what "steadying" means before desire is fully conquered. Full mastery of desire comes *through* this sustained karmayoga, not as a precondition for it. | `evaṃ buddheḥ paraṃ buddhvā saṃstabhyātmānam ātmanā / jahi śatruṃ mahābāho kāmarūpaṃ durāsadam` (G 3.43); `saṃstabhyātmānam = karmayoge'vasthāpanam` (TC 3.43); `durāsadam — anuṣṭhitakarmayogair anirasta pāpair agṛhītasudṛḍhasattvakavacaiḥ apākartuṃ aśakyam` (TC 3.43) |
-| **Not advised:** do not try to defeat desire by direct confrontation without karmayoga ground under you. Desire (*kāma*) is unapproachable (*durāsada*) for one who has not done karmayoga, not dispelled past sin, and not put on the armour of well-established sattva. | `durāsadam` (G 3.43); TC 3.43 as above |
+| **Not advised — direct confrontation with kāma without karmayoga ground:** do not try to defeat desire by direct confrontation alone. Desire (*kāma*) is unapproachable (*durāsada*) for one who has not done karmayoga, not dispelled past sin, and not put on the armour of well-established sattva. | `durāsadam` (G 3.43); TC 3.43 as above |
 
 ## B5. The character of the practitioner in daily life
 
-Chapter 12 (verses 13–19) supplies a systematic map of the character qualities the karmayogī cultivates alongside the sitting practice. Rāmānuja identifies these as `upādeyān guṇān` — qualities *to be taken up* by the karmaniṣṭha — not merely fruits to be expected later. The TC confirms that the "bhakti" mentioned in these verses is `karmayogāntarbhūtabhaktiḥ` — the bhakti that is *within* karmayoga, subordinate but present, per the milk-and-sugar principle.
+Chapter 12 (verses 13–19) supplies a systematic map of the character qualities the karmayogī cultivates alongside the meditation practice. Rāmānuja identifies these as `upādeyān guṇān` — qualities *to be taken up* by the karmaniṣṭha — not merely fruits to be expected later. The TC confirms that the "bhakti" mentioned in these verses is `karmayogāntarbhūtabhaktiḥ` — the bhakti that is *within* karmayoga, subordinate but present, per the milk-and-sugar principle.
 
 **In relation to all beings:**
 
@@ -223,7 +219,7 @@ Chapter 12 (verses 13–19) supplies a systematic map of the character qualities
 
 | Practice | Sanskrit phrase & reference |
 |---|---|
-| Be equal toward **praise and blame** — "mounin" here does not mean a vow of silence or refraining from speech; it means *not reacting* to praise or blame from others. (Those who praise you do so because you praise; those who blame do so because you blame — not reacting to either breaks the cycle.) | `tulyani ndāstutiḥ maunī` (G 12.19); `maunin = nindāstutyor nimittabhūtānāṃ pratighodbhavaṃ na darśayan` (TC 12.19) |
+| Be equal toward **praise and blame** — "mounin" here does not mean a vow of silence or refraining from speech; it means *not reacting* to praise or blame from others. (Those who praise you do so because you praise; those who blame do so because you blame — not reacting to either breaks the cycle.) | `tulyanindāstutiḥ maunī` (G 12.19); `maunin = nindāstutyor nimittabhūtānāṃ pratighodbhavaṃ na darśayan` (TC 12.19) |
 | Be **equal toward enemies and friends even when they are present** — not merely non-hating at a distance, but genuinely unmoved by their proximity, since presence intensifies disturbance. | `samaḥ śatrau ca mitre ca` (G 12.18); `sannihiteṣu samacittatvaṃ … sannidhi hi vikāram atiśayena janayati` (TC 12.18) |
 | Be **unattached to dwelling** — not that having a home is forbidden (TC explicitly rejects the sannyāsī-only reading), but that no attachment to house, field, or possession is carried. This applies to everyone. | `aniketaḥ` (G 12.19); `niketa-saṃgamātram eva niṣevyatayā vivakṣitam … gṛhasthādiṣu niketasadbhāvanivṛtteranupakārakatvāt` (TC 12.19) |
 
@@ -237,9 +233,9 @@ Chapter 12 (verses 13–19) supplies a systematic map of the character qualities
 
 | Practice | Sanskrit phrase & reference |
 |---|---|
-| Be **continuously in yoga** — not that the sitting is uninterrupted (impossible), but that the underlying orientation of the mind is constantly toward the self, contemplating it as distinct from prakṛti. The absence of non-self thinking is itself part of yoga. | `satatam yogī` (G 12.14); `satatam prakṛtiviyuktātmānusandhānapara` (Bh 12.14); `anātmacintananivṛttir api yogāntaraṅgam` (TC 12.14) |
+| Be **continuously in yoga** — not that the formal meditation is uninterrupted (impossible), but that the underlying orientation of the mind is constantly toward the self, contemplating it as distinct from prakṛti. The absence of non-self thinking is itself part of yoga. | `satatam yogī` (G 12.14); `satatam prakṛtiviyuktātmānusandhānapara` (Bh 12.14); `anātmacintananivṛttir api yogāntaraṅgam` (TC 12.14) |
 | Keep the **mind controlled** (`yatātmā`) and hold **firm conviction** in the truths taught in adhyātmaśāstra — especially in situations where doubt might arise. This conviction is what enables steady practice. | `yatātmā dṛḍhaniścayaḥ` (G 12.14); `niyamitamanovṛttiḥ; adhyātmaśāstroditeṣv artheṣu dṛḍhaniścayaḥ` (Bh 12.14) |
-| Keep the **mind and intellect offered to the Lord**: thinking of Him as the one to be worshipped (mind-offering), and holding the conviction that He gives the fruit (intellect-offering). | `mayy arpitamanobud dhiḥ` (G 12.14); `āradhyatvena cintanam manaso'rpaṇam; phalapradadatvādhyavasāyo buddhyarpaṇam` (TC 12.14) |
+| Keep the **mind and intellect offered to the Lord**: thinking of Him as the one to be worshipped (mind-offering), and holding the conviction that He gives the fruit (intellect-offering). | `mayy arpitamanobuddhiḥ` (G 12.14); `āradhyatvena cintanam manaso'rpaṇam; phalapradadatvādhyavasāyo buddhyarpaṇam` (TC 12.14) |
 | Have **no desire for anything other than the self**; keep the body **pure** by prescribed means; be **capable** of prescribed actions; be **indifferent** to things neither prescribed nor prohibited (not the broader impartiality of 12.18, but specifically toward the in-between); be **free of distress** in completing prescribed duties despite unavoidable difficulties; and **abandon all non-prescribed activity**. | `anapekṣaḥ śucir dakṣa udāsīno gatavyathaḥ / sarvārambhaparyāgī` (G 12.16); `ātmavyatirikte kṛtsne vastunyanapekṣaḥ; anyatrodāsīnaḥ [= avihitāpratiṣiddheṣu]; śāstrīyakryānirvṛttau … vyathārahitaḥ; śāstrīyavyatiriktasarvakarmārambhaparyāgī` (Bh 12.16) |
 
 **Cross-reference — the guṇātīta marks (ch. 14):** Chapter 14 revisits the same character ideal under a guṇa lens. The one who has crossed the guṇas is called *dhīra* — skilled at discriminating prakṛti from the self (`prakṛty-ātma-viveka-kuśalaḥ`, Bh 14.24) — and *svastha* — resting in one's own self alone (`sva-ātmani sthitaḥ`, `sva-ātma-eka-priyatvena`, Bh 14.24). The same equanimities (equal in pleasure-pain, lump-stone-gold, praise-blame, friend-foe) reappear there almost verbatim and are covered in the sthitaprajña material (A1, C6) and this section. **Critical point:** these marks (14.22–25) are presented as *fruits* of unswerving bhakti toward the Lord (14.26), not as prerequisites the practitioner must first manufacture before bhakti becomes possible. Recognise them as a waypost the practice produces, not a gate to clear before sitting.
@@ -288,11 +284,11 @@ Chapter 17 divides tapas (austerity) into three by the instrument that *predomin
 
 ---
 
-# Part C — The sitting itself
+# Part C — The meditation itself
 
 ## C1. Time, place, and seat
 
-The external apparatus of the practice (bāhya-yogopakaraṇa), stated as concrete how-to.
+The external apparatus of the practice (bāhya-yogopakaraṇa) — the setting for meditation (dhyāna: the seated practice of turning the mind inward toward the self) — stated as concrete how-to.
 
 | Practice | Sanskrit phrase & reference |
 |---|---|
@@ -314,24 +310,26 @@ The inner apparatus — the body and the eyes brought under exact regulation, th
 
 ## C3. Where the mind rests, and why (the Lord as support; the deadlock broken)
 
-The engine of the sitting, and the one "argument" that *is* the practice. Sense-mastery and self-vision each seem to require the other; resting the mind on the Lord breaks the circle and purifies the mind.
+The engine of the meditation, and the one "argument" that *is* the practice. Sense-mastery and self-vision each seem to require the other; resting the mind on the Lord breaks the circle and purifies the mind.
 
 | Practice | Sanskrit phrase & reference |
 |---|---|
 | **The deadlock:** even for the striving, the turbulent senses forcibly carry off the mind — so sense-conquest depends on self-vision and self-vision on sense-conquest; hence steadfast knowledge is *hard to attain*. | `indriyāṇi pramāthīni haranti prasabhaṃ manaḥ` (G 2.60); `jñānaniṣṭhā duṣprāpā` (Bh 2.60) |
 | **The resolution:** to be rid of all this, restrain the senses and sit *intent on Me*. The mind set on the Lord, its taint wholly burnt, becomes pure and craving-free; the purified mind masters the senses; the sense-mastered mind *then becomes able to behold the self*. | `tāni sarvāṇi saṃyamya yukta āsīta matparaḥ` (G 2.61); `nirdagdhāśeṣakalmaṣatayā … tato vaśyendriyaṃ mana ātmadarśanāya prabhavati` (Bh 2.61) |
 | **Why the Lord is enjoined here even though the self is the goal:** holding the mind on the Lord is the *cause of the mind's purity* and steadiness — the intermediate operation that makes self-vision possible. | `mananairmalyahetubhūtāṃ manaso bhagavati śubhāśraye sthitim` (Bh, intro to 6.16); `niścalamānasatve … hetoḥ avāntaravyāpāraḥ` (TC 6.15) |
-| **Not advised:** do not attempt sense-conquest by the weight of your *own* effort, without first resting the mind on the Lord — that way leads to ruin. | `svayatnagauraveṇendriyajaye pravṛtto vinaṣṭo bhavati` (Bh 2.62) |
+| **Not advised — sense-conquest by personal effort alone:** do not attempt sense-conquest by the weight of your *own* effort, without first resting the mind on the Lord — that way leads to ruin. | `svayatnagauraveṇendriyajaye pravṛtto vinaṣṭo bhavati` (Bh 2.62) |
 
 ## C4. Withdrawing the senses, the breath, and moderation
+
+Once seated and positioned, the work of withdrawal begins — senses, resolve-born desires, and breath, each brought to rest.
 
 | Practice | Sanskrit phrase & reference |
 |---|---|
 | Draw the senses back from their objects **completely**, as a tortoise draws in its limbs — this restraint being expressly an *aid* to contemplation of the self, not an end in itself. | `kūrmo'ṅgānīva sarvaśaḥ / indriyāṇīndriyārthebhyaḥ` (G 2.58); `indriyanirodhasya ātmamananāṅgatā darśitā` (TC 2.58) |
 | **How to drop desires:** resolve-born desires (sons, fields) can be dropped outright *by the mind*, by contemplating that they belong only to the karma-given body, not to the self; for the unavoidable contact-born ones (cold, heat), drop the *gladness and aversion* they cause; then rein in the whole troop of senses from every side. | `saṅkalpaprabhavān kāmāṃs tyaktvā sarvān aśeṣataḥ / manasaivendriyagrāmaṃ viniyamya samantataḥ` (G 6.24); `sparśajāḥ saṅkalpajāś ceti dvividhāḥ kāmāḥ … tannimittaharṣodvegau tyaktvā` (Bh 6.24) |
 | **Breath:** put external contacts outside; fix the gaze between the brows at the nose-tip; **equalize** the in- and out-breath moving in the nostrils — quiet and even, *neither breathing in long nor out long* (only the equalizing is enjoined; no forced breath-control). | `sparśān kṛtvā bahir bāhyān … prāṇāpānau samau kṛtvā nāsābhyantaracāriṇau` (G 5.27); `na dīrgham ucchvasan nāpi niśvasan`; `samau kṛtvā ity etad eva vidheyam` (TC 5.27) |
-| **Not advised — neither starve nor over-eat**, neither over-sleep nor over-wake. The positive measure: measured food, recreation, exertion, and sleep — by rule, *half the belly for food, a quarter for water, a quarter left for air*. | `nātyaśnatas tu yogo'sti na caikāntam anaśnataḥ` (G 6.16); `yuktāhāravihārasya … yogo bhavati duḥkhahā` (G 6.17); `udarasyārdham annasya … caturtham avaśeṣayet` (cited TC 6.16–17) |
-| **Not advised — this is not blanking the mind.** "One-pointed" means withdrawn from *external* objects only, not the extinction of all mental activity — otherwise beholding the self could not occur either. | `bāhyaviṣayebhya evāyam upasaṃhāraḥ … anyathātmāvalokanam api na syāt` (TC 6.12) |
+| **Not advised — excess or deficiency in food and sleep:** neither starve nor over-eat, neither over-sleep nor over-wake. The positive measure: measured food, recreation, exertion, and sleep — by rule, *half the belly for food, a quarter for water, a quarter left for air*. | `nātyaśnatas tu yogo'sti na caikāntam anaśnataḥ` (G 6.16); `yuktāhāravihārasya … yogo bhavati duḥkhahā` (G 6.17); `udarasyārdham annasya … caturtham avaśeṣayet` (cited TC 6.16–17) |
+| **Not advised — blanking the mind:** "one-pointed" means withdrawn from *external* objects only, not the extinction of all mental activity — otherwise beholding the self could not occur either. | `bāhyaviṣayebhya evāyam upasaṃhāraḥ … anyathātmāvalokanam api na syāt` (TC 6.12) |
 
 ## C5. Settling the mind, and bringing it back — the core technique
 
@@ -339,10 +337,10 @@ This is the heart of the *how*: how to settle the mind, and what to do every tim
 
 | Practice | Sanskrit phrase & reference |
 |---|---|
-| **Where to seek the self in the sitting:** the self dwells in the heart by its own form (*hṛdi svarūpeṇāvasthānam*); it is present elsewhere in the body by the spread of its illuminating knowledge, as a lamp's light fills a room from one point. When settling the mind, orient it toward the heart — not as an anatomical location but as the site of the self's own form, the locus of self-luminous knowing. | `hṛdi sarvasya viṣṭhitam` (G 13.17); `hṛdi svarūpeṇāvasthānam` (Bh 13.17); `jyotiṣām api taj jyotiḥ` (G 13.17) |
+| **Where to seek the self in the meditation:** the self dwells in the heart by its own form (*hṛdi svarūpeṇāvasthānam*); it is present elsewhere in the body by the spread of its illuminating knowledge, as a lamp's light fills a room from one point. When settling the mind, orient it toward the heart — not as an anatomical location but as the site of the self's own form, the locus of self-luminous knowing. | `hṛdi sarvasya viṣṭhitam` (G 13.17); `hṛdi svarūpeṇāvasthānam` (Bh 13.17); `jyotiṣām api taj jyotiḥ` (G 13.17) |
 | **Settle it gradually**, little by little, by the **firmly-held discriminating intellect**; make the mind *stand established in the self*, and **think of nothing else at all**. (Not a forced or sudden seizure — a graded withdrawal from everything other than the self.) | `śanaiḥ śanair uparamed buddhyā dhṛtigṛhītayā / ātmasaṃsthaṃ manaḥ kṛtvā na kiñcid api cintayet` (G 6.25); `dhṛtigṛhītayā vivekaviṣayayā buddhyā` (Bh 6.25) |
 | **Bringing it back:** from whatever object the fickle, unsteady mind wanders out, **from that, each time, restrain it and lead it back under control in the self** — the *lever* that subdues it being the contemplation of the self's **surpassing happiness** (not force). | `yato yato niścarati manaś cañcalam asthiram / tatas tato niyamyaitad ātmany eva vaśaṃ nayet` (G 6.26); `atiśayitasukhabhāvanayā vaśaṃ nayet` (Bh 6.26) |
-| The image of success: as a **lamp in a windless place does not flicker**, so the self's own knowledge-light stands motionless once every other movement of the mind has ceased. | `yathā dīpo nivātastho neṅgate sopamā smṛtā` (G 6.19); `niścalo jñānaprabha ātmā tiṣṭhati` (Bh 6.19) |
+| Hold this image as a reference during the meditation: when every other movement of the mind has ceased, the self's knowledge-light stands motionless — as a **lamp in a windless place does not flicker**. | `yathā dīpo nivātastho neṅgate sopamā smṛtā` (G 6.19); `niścalo jñānaprabha ātmā tiṣṭhati` (Bh 6.19) |
 
 ## C6. The four graded stages of steadiness
 
@@ -358,11 +356,13 @@ The discipline ripens through four stages. (The verses name them summit-first; i
 
 ## C7. Guarding the mind, and restraining the surge
 
+Even after settling the mind, two dangers remain: the mind that follows the senses outward, and the surge of desire-and-anger that rises before the body can act.
+
 | Practice | Sanskrit phrase & reference |
 |---|---|
-| **Not advised:** do not let the mind run *after* the wandering senses — the mind that follows them carries off wisdom, as wind carries off a boat. Hold the senses wholly back; then wisdom stands firm. | `indriyāṇāṃ hi caratāṃ yan mano'nuvidhīyate / tad asya harati prajñāṃ vāyur nāvam ivāmbhasi` (G 2.67); `nigṛhītāni sarvaśaḥ indriyāṇi` (G 2.68) |
+| **Not advised — following the wandering senses:** do not let the mind run *after* the wandering senses — the mind that follows them carries off wisdom, as wind carries off a boat. Hold the senses wholly back; then wisdom stands firm. | `indriyāṇāṃ hi caratāṃ yan mano'nuvidhīyate / tad asya harati prajñāṃ vāyur nāvam ivāmbhasi` (G 2.67); `nigṛhītāni sarvaśaḥ indriyāṇi` (G 2.68) |
 | **Restrain** (not merely endure) the over-hasty surge of mind, speech, and body born of desire and anger — here, before the body falls. The power to restrain it is the *joy of self-experience*. | `kāmakrodhodbhavaṃ vegaṃ … soḍhum` (G 5.23); `soḍhum = niroddhum`; `ātmānubhavaprītyā … niroddhuṃ yaḥ śaknoti` (Bh 5.23) |
-| **When a guṇa-state is active during the sit** — dullness, restlessness, or ease arises — recognize: "it is merely the guṇas operating in their own effects." Sit *as if indifferent* (*udāsīnavat*), content in beholding the self as distinct from the guṇas. Neither hate the agitation or dullness when it arises nor crave the clarity when it ceases. Do not stir to act in conformity with the guṇa-effect — don't pursue the restlessness, and don't clutch the lucidity. (The Part E diagnostic table gives the full map; this is the operational stance during the sit itself.) | `guṇā vartanta ity eva yo'vatiṣṭhati na iṅgate` (G 14.23); `udāsīnavad āsīnaḥ` (G 14.23); `guṇa-vyatirikta-ātma-avalokana-tṛptyā` (Bh 14.23); `na guṇa-kārya-anuguṇaṃ ceṣṭate` (Bh 14.23) |
+| **When a guṇa-state is active during the meditation** — dullness, restlessness, or ease arises — recognize: "it is merely the guṇas operating in their own effects." Sit *as if indifferent* (*udāsīnavat*), content in beholding the self as distinct from the guṇas. Neither hate the agitation or dullness when it arises nor crave the clarity when it ceases. Do not stir to act in conformity with the guṇa-effect — don't pursue the restlessness, and don't clutch the lucidity. (The Part E diagnostic table gives the full map; this is the operational stance during the meditation itself.) | `guṇā vartanta ity eva yo'vatiṣṭhati na iṅgate` (G 14.23); `udāsīnavad āsīnaḥ` (G 14.23); `guṇa-vyatirikta-ātma-avalokana-tṛptyā` (Bh 14.23); `na guṇa-kārya-anuguṇaṃ ceṣṭate` (Bh 14.23) |
 
 ---
 
@@ -370,11 +370,15 @@ The discipline ripens through four stages. (The verses name them summit-first; i
 
 ## D1. The cascade of ruin
 
+The cascade that begins when the practice slips — shown step by step, so the practitioner can recognise it early.
+
 | Practice | Sanskrit phrase & reference |
 |---|---|
 | Brooding *on objects* (rather than on the self / the Lord) → attachment → desire → anger → delusion → loss of memory → ruin of the discerning intellect → and one perishes. | `dhyāyato viṣayān … saṅgaḥ … kāmaḥ … krodhaḥ … saṃmohaḥ … smṛtivibhramaḥ … buddhināśo … praṇaśyati` (G 2.62–63) |
 
 ## D2. Serenity, and the supreme happiness gained without strain
+
+Serenity (*prasāda*) is the first mark that the practice is working — and the happiness it leads to requires no further effort to produce.
 
 | Practice | Sanskrit phrase & reference |
 |---|---|
@@ -384,6 +388,8 @@ The discipline ripens through four stages. (The verses name them summit-first; i
 
 ## D3. The established state, and the fourfold ripening of the fruit
 
+What the established state looks like, and how the fruit of equal vision deepens in four stages.
+
 | Practice | Sanskrit phrase & reference |
 |---|---|
 | Reversal of day and night: what is "night" to all beings — the self — is where the controlled one *stays awake*, sitting and beholding the self; steady as the ocean, unmoved as objects enter sensory range, content by the vision of his own self, free of longing, "mine," and "I." | `yā niśā sarvabhūtānāṃ tasyāṃ jāgarti saṃyamī` (G 2.69); `āpūryamāṇam acalapratiṣṭhaṃ samudram` (G 2.70); `vihāya kāmān … niḥspṛho nirmamo nirahaṅkāraḥ` (G 2.71) |
@@ -391,6 +397,8 @@ The discipline ripens through four stages. (The verses name them summit-first; i
 | **The fruit ripens fourfold** (the deepening of equal vision): (1) seeing the self standing in all beings and all beings in the self, equal everywhere; (2) seeing one's purified self's *parity with the Lord* — so that the vision is never lost; (3) worshipping the Lord as abiding in all, however one acts; (4) the summit — by the *analogy of one's own self*, seeing pleasure and pain the same everywhere. | `sarvabhūtastham ātmānaṃ sarvabhūtāni cātmani / īkṣate … samadarśanaḥ` (G 6.29); `yo māṃ paśyati sarvatra` (G 6.30); `sarvabhūtasthitaṃ yo māṃ bhajaty ekatvam āsthitaḥ` (G 6.31); `ātmaupamyena sarvatra samaṃ paśyati … sa yogī paramo mataḥ` (G 6.32) |
 
 ## D4. Perseverance, and the culmination
+
+No genuine effort is wasted: if the practice falls short in this life, former practice carries the practitioner onward.
 
 | Practice | Sanskrit phrase & reference |
 |---|---|
@@ -401,19 +409,18 @@ The discipline ripens through four stages. (The verses name them summit-first; i
 
 # Part E — If this, then that (guides to states and situations)
 
-*A quick map for the practitioner. Five tables, in order of use: where you are overall and what to do; what is happening in the current sit; what to do when the mind resists; what helps and what hinders; and how to recognise progress. Consult the relevant table directly — they are designed to be scanned, not read through.*
+*A quick map for the practitioner. Five tables, in order of use: where you are overall and what to do; what is happening in the current meditation; what to do when the mind resists; what helps and what hinders; and how to recognise progress. Consult the relevant table directly — they are designed to be scanned, not read through. For difficulties during the meditation, go directly to tables 2 and 3.*
 
-## Where you are — and what to do
+## Where am I in the practice — and what should I be doing?
 
 | If this | then this | Reference |
 |---|---|---|
 | You cannot access even karmayoga with the required steadiness | faithful hearing (*śravaṇa*) of the teaching — approach a teacher through ācāryopāsana (B6); even this alone crosses death | `anye tv evam ajānantaḥ śrutvānyebhya upāsate / te'pi cātitarante eva mṛtyuṃ śrutiparāyaṇāḥ` (G 13.25) |
-| Your mind is still drawn by objects and discrimination is unstable | karmayoga is your route — almost all beginners are here; see A3 | `karmayogena cāpare` (G 13.24) |
-| You cannot approach even the Lord's works with the required love | take up karmayoga of the first hexad with fruit-renunciation and a controlled mind (Level 4) — this purifies the inner instrument, enabling ātmadhyāna (the seated practice of Parts C–C6), from which self-vision arises, and from self-vision, bhakti spontaneously | `sarvakarmaphalatyāgaṃ tataḥ kuru yatātmavān` (G 12.11); `ātmadhyānena … pratyagātmani sākṣātkṛte sati mayi parā bhaktiḥ svayam evotpadyate` (Bh 12.11) |
-| You are still *climbing* toward yoga (not yet steady) | action — karmayoga — is your means | `ārurukṣor muner yogaṃ karma kāraṇam` (G 6.3) |
-| Your mind is not convulsed by the dualities and is outwardly quiet | you are at the *entry floor* — fit to begin sitting (6.7); no more is needed to start | `yogārambhayogyā avasthā` (Bh 6.7); `jitātmanaḥ praśāntasya paramātmā samāhitaḥ` (G 6.7) |
-| You cannot maintain sustained loving remembrance | take up works directly for the Lord — worship, names, prostration, service (mat-karma, Level 3) | `matkarmaparo bhava` (G 12.10) |
+| Your mind is still drawn by objects and discrimination is unstable | karmayoga is your route — almost all beginners are here; see A3 | `karmayogena cāpare` (G 13.24); `ārurukṣor muner yogaṃ karma kāraṇam` (G 6.3) |
+| You cannot approach even the Lord's works with the required love | take up karmayoga of the first hexad with fruit-renunciation and a controlled mind (Foundation — A4) — this purifies the inner instrument, enabling ātmadhyāna (the seated meditation of Parts C–C6), from which self-vision arises, and from self-vision, bhakti spontaneously | `sarvakarmaphalatyāgaṃ tataḥ kuru yatātmavān` (G 12.11); `ātmadhyānena … pratyagātmani sākṣātkṛte sati mayi parā bhaktiḥ svayam evotpadyate` (Bh 12.11) |
+| Your mind is not convulsed by the dualities and is outwardly quiet | you are at the *entry floor* — fit to begin meditating (6.7); no more is needed to start | `yogārambhayogyā avasthā` (Bh 6.7); `jitātmanaḥ praśāntasya paramātmā samāhitaḥ` (G 6.7) |
 | You cannot fix the mind on Him all at once | practise repeated loving remembrance of His qualities (abhyāsa-yoga, Level 2) | `abhyāsayogena tato mām icchāptum` (G 12.9) |
+| You cannot maintain sustained loving remembrance | take up works directly for the Lord — worship, names, prostration, service (mat-karma, Level 3) | `matkarmaparo bhava` (G 12.10) |
 | You can fix the mind steadily on the Lord as the supreme goal | do so directly and dwell in Him | `mayy eva mana ādhatsva mayi buddhiṃ niveśaya` (G 12.8) |
 | You are already *established* in yoga | cessation of action is your means | `yogārūḍhasya tasyaiva śamaḥ` (G 6.3) |
 | You cling neither to objects nor to actions, all resolve renounced | you are "mounted" (yogārūḍha) | `na karmasv anuṣajjate sarvasaṅkalpasaṃnyāsī yogārūḍhas tadocyate` (G 6.4) |
@@ -424,19 +431,17 @@ The discipline ripens through four stages. (The verses name them summit-first; i
 | You can sustain discrimination of self from field but not yet silent inner sight | jñānayoga (sustained discriminative inquiry) is your route | `anye sāṅkhyena yogena` (G 13.24) |
 | You can hold the mind inward in silent meditation on the self directly | *dhyāna* (direct seated self-sight) is your route — proceed to Parts C–C6 | `dhyānenātmani paśyanti kecid ātmānam ātmanā` (G 13.24) |
 
-## Reading the inner weather — which guṇa is moving, and what to do
+## My meditation is dull, restless, or clear — what is happening and what do I do?
 
-*Each guṇa waxes by overpowering the other two, by turns — none is permanent (`guṇā … paryāyeṇa … vartante`, Bh 14.10). A dull or agitated sit is weather, not verdict; the quality will turn. Recognise what is operating and respond — neither being carried by it nor fighting it with aversion.*
+*Each guṇa waxes by overpowering the other two, by turns — none is permanent. A dull or agitated meditation is weather, not verdict; the quality will turn. Recognise what is operating and respond — neither being carried by it nor fighting it with aversion.*
 
-| What you notice | How it binds | Response |
-|---|---|---|
-| **Sattva dominant** — clarity, lucidity, ease; the mind illumines things, knowing comes readily, the sit feels light | Binds by attachment to the pleasantness of the clarity (*sukha-saṅga*) and the enjoyment of "knowing" (*jñāna-saṅga*) — the subtle trap: even a clear sit can bind through clinging to its pleasantness | Receive the clarity without clutching it. Turn it toward beholding the self or resting on the Lord; do not mistake the pleasant ease for the goal |
-| **Rajas dominant** — restlessness, greed, urge to start things (*ārambha*), disquiet (*aśama*), longing (*spṛhā*) — the mind wants to initiate, plan, acquire | Binds by attachment to doing (*karma-saṅga*) and thirst (*tṛṣṇā*) — each impulse generates another | Apply dispassion (*vairāgya*): recognise the restlessness as the guṇa's work, not yours. Hold the witness-stance (*udāsīnavat*, see C7). Return the mind to the Lord as support. Do not follow the initiating impulse |
-| **Tamas dominant** — dullness (*aprakāśa*), inertia (*apravṛtti*), heedlessness (*pramāda*), fog (*moha*) — nothing seems to matter, the mind drifts or sleeps | Binds by heedlessness, sloth (*ālasya*), and drowsiness (*nidrā*) — the fog can feel like depth, but is not | Rouse with practice (*abhyāsa*): correct posture and breath (C2, C4); restate the object clearly; return to the sit. Do not mistake fog for deep peace. The weather shifts — continue |
+| What you notice | How it binds | Response | Reference |
+|---|---|---|---|
+| **Sattva dominant** — clarity, lucidity, ease; the mind illumines things, knowing comes readily, the meditation feels light | Binds by attachment to the pleasantness of the clarity (*sukha-saṅga*) and the enjoyment of "knowing" (*jñāna-saṅga*) — the subtle trap: even a clear meditation can bind through clinging to its pleasantness | Receive the clarity without clutching it. Turn it toward beholding the self or resting on the Lord; do not mistake the pleasant ease for the goal | G 14.11; Bh 14.11 |
+| **Rajas dominant** — restlessness, greed, urge to start things (*ārambha*), disquiet (*aśama*), longing (*spṛhā*) — the mind wants to initiate, plan, acquire | Binds by attachment to doing (*karma-saṅga*) and thirst (*tṛṣṇā*) — each impulse generates another | Apply dispassion (*vairāgya*): recognise the restlessness as the guṇa's work, not yours. Hold the witness-stance (*udāsīnavat*, see C7). Return the mind to the Lord as support. Do not follow the initiating impulse | G 14.12 |
+| **Tamas dominant** — dullness (*aprakāśa*), inertia (*apravṛtti*), heedlessness (*pramāda*), fog (*moha*) — nothing seems to matter, the mind drifts or sleeps | Binds by heedlessness, sloth (*ālasya*), and drowsiness (*nidrā*) — the fog can feel like depth, but is not | Rouse with practice (*abhyāsa*): correct posture and breath (C2, C4); restate the object clearly; return to the meditation. Do not mistake fog for deep peace. The weather shifts — continue | G 14.13; Bh 14.10 |
 
-`prakāśa`, `jñāna` (G 14.11; Bh 14.11) · `lobhaḥ pravṛttir ārambhaḥ … aśamaḥ spṛhā` (G 14.12) · `aprakāśo'pravṛttiś ca pramādo moha eva ca` (G 14.13) · `guṇā … paryāyeṇa … vartante` (Bh 14.10)
-
-## When the mind resists → how to respond
+## My mind will not settle — what do I do?
 
 | If this | then this | Reference |
 |---|---|---|
@@ -450,7 +455,7 @@ The discipline ripens through four stages. (The verses name them summit-first; i
 | Desire re-emerges even when senses, mind, and buddhi are all quiet | you are at the root — kāma itself, beyond the buddhi; this is defeated only through sustained karmayoga, not force; steady the mind in karmayoga and continue | `yo buddheḥ paratastu saḥ` = kāma (TC 3.42); `saṃstabhyātmānam = karmayoge'vasthāpanam` (TC 3.43) |
 | The self is seen as higher (sweeter) | even the residual relish for objects ceases | `raso'py asya paraṃ dṛṣṭvā nivartate` (G 2.59) |
 
-## What blocks or feeds the practice → the result
+## What helps and what hinders the practice?
 
 | If this | then this | Reference |
 |---|---|---|
@@ -461,10 +466,12 @@ The discipline ripens through four stages. (The verses name them summit-first; i
 | The mind is set on the Lord | its taint is burnt, it masters the senses, and becomes able to behold the self | `nirdagdhāśeṣakalmaṣatayā … ātmadarśanāya prabhavati` (Bh 2.61) |
 | The senses move freed of attraction-aversion and controlled | serenity; and in serenity, all sorrows destroyed and the intellect quickly steadied | `prasādam adhigacchati … prasāde sarvaduḥkhānāṃ hāniḥ` (G 2.64–65) |
 
-## Signs of progress — from early to arrived
+## How do I know I am making progress?
 
 | If this | then this | Reference |
 |---|---|---|
+| You can deliberately withdraw the senses during the meditation, even briefly, though they do not yet stay inward | you are at the *striving* stage — the first step of the four-stage ascent; the practice is working | `yatamānasaṃjñā` (TC 2.58); G 2.58 |
+| Residual attraction-and-aversion is met with indifference rather than engagement — you neither welcome nor hate what arises | you are at the *ripening* stage; the second step of the ascent | `vyatirekasaṃjñā` (TC 2.57); G 2.57 |
 | The mind comes to rest; you see the self and are satisfied in it; you know the absolute supra-sensory happiness; established, you do not swerve; you count no gain greater, and no sorrow shakes you | *know that* to be "yoga" | `yatroparamate cittaṃ … taṃ vidyād duḥkhasaṃyogaviyogaṃ yogasaṃjñitam` (G 6.20–23) |
 | The mind is established in sameness | you stand in brahman, and saṃsāra is conquered here itself | `sāmye sthitaṃ manaḥ … brahmaṇi te sthitāḥ` (G 5.19) |
 | You can restrain the surge of desire-and-anger before the body falls | you are yoked and happy | `śaknotīhaiva yaḥ soḍhuṃ … sa yuktaḥ sa sukhī naraḥ` (G 5.23) |
@@ -475,8 +482,15 @@ The discipline ripens through four stages. (The verses name them summit-first; i
 # The bare procedure, in order
 
 1. **Orient correctly** — the self's eternity as the conviction to hold; the Lord as both support and ultimate end; self-vision as the proximate goal that opens into bhakti (A1, A2). Begin at whichever level of the practice ladder you can genuinely access (A4).
-2. **Under all activity**, hold non-doership — knowing the body as the field (*kṣetra*) and the self as its knower (*kṣetrajña*), the attentive witness (*upadraṣṭā*) — "the guṇas act among the guṇas; the conditioned doership born of ahaṃkāra is not from my nature" — and place all actions in the Lord knowing He is the antaryāmin (B1). Sustain the two-sided dispassion: the self sweeter, objects faulty — which are also the two levers *abhyāsa* and *vairāgya* (B2). When at Level 2 of the ladder, direct abhyāsa toward the Lord's qualities as loving remembrance. Keep equal vision (B3) and cultivate the character qualities of B5, the twenty virtues of B6 (the knowledge-instrument itself, not a separate moral track), and the mental austerities of B7 (anger-free mind, inclination toward others' welfare, curbing the speech-impulse, establishing on the dhyeya, purging non-self intention) as ongoing daily disciplines. Know the enemy and its four stations; place the mind in karmayoga when kāma re-emerges (B4). **Karmayoga purifies the inner instrument; the sitting practice of steps 3–6 is the ātmadhyāna that the purified instrument then makes possible — it is not parallel to karmayoga but is what karmayoga produces the conditions for.**
-3. **Sit** daily at the fixed time, alone in a silent place, on a clean firm back-supported seat, seated — not standing or lying (C1).
+2. **Under all activity**, hold non-doership — knowing the body as the field (*kṣetra*) and the self as its knower (*kṣetrajña*), the attentive witness (*upadraṣṭā*) — "the guṇas act among the guṇas; the conditioned doership born of ahaṃkāra is not from my nature" — and place all actions in the Lord knowing He is the antaryāmin (B1). Know the enemy and its four stations; place the mind in karmayoga when kāma re-emerges (B4).
+
+    Sustain the two-sided dispassion: the self sweeter, objects faulty — which are also the two levers *abhyāsa* and *vairāgya* — and when at Level 2 of the ladder, direct abhyāsa toward the Lord's qualities as loving remembrance (B2). Keep equal vision (B3).
+
+    Cultivate the character qualities of B5, the twenty virtues of B6 (the knowledge-instrument itself, not a separate moral track), and the mental austerities of B7 (anger-free mind, inclination toward others' welfare, curbing the speech-impulse, establishing on the dhyeya, purging non-self intention) as ongoing daily disciplines.
+
+    *[Karmayoga purifies the inner instrument; the meditation of steps 3–6 is the ātmadhyāna that the purified instrument then makes possible — not parallel to karmayoga but what karmayoga produces the conditions for.]*
+
+3. **Meditate** daily at the fixed time, alone in a silent place, on a clean firm back-supported seat, seated — not standing or lying (C1).
 4. Hold **trunk-head-neck erect and supported**; gaze lightly toward your own nose-tip, not looking about; calm, fearless, celibate in the full sense. **Restrain the mind and place it on the Lord** (C2) — this alone breaks the deadlock between sense-mastery and self-vision (C3).
 5. **Withdraw the senses** completely; drop resolve-born desires by seeing they belong to the body; drop gladness and aversion at unavoidable sensations; equalize the breath quietly; eat, sleep, and exert in measure — not fasting, not over-eating, not blanking the mind (C4).
 6. **Settle the mind gradually** by the firm discriminating intellect, establish it in the self, think of nothing else; every time it wanders, lead it back — the lever being the self's surpassing happiness (C5). Ripen through the four stages — this ascent *is* the ātmadhyāna; guard the mind and restrain the surge (C6, C7).
@@ -488,31 +502,31 @@ The discipline ripens through four stages. (The verses name them summit-first; i
 
 **Q. The teaching says "establish the mind in the self" but also "set the mind on the Lord." Aren't these contradictory objects?**
 
-Two roles in one sequence, not rivals. The **self is the proximate end to be beheld** within the first hexad; the **Lord is the support the mind rests on**, and the ultimate end. You cannot rest on the bare self directly — see the deadlock (C3): craving doesn't go by sense-withdrawal alone and the senses keep dragging the mind off. Resting on the Lord burns the taint, the purified mind masters the senses, and only then is it able to behold the self — `tato vaśyendriyaṃ mana ātmadarśanāya prabhavati` (Bh 2.61). Chapter 6 confirms it: holding the mind on the Lord is enjoined within the self-yoga precisely as the *cause of the mind's purity and steadiness* (`manasaḥ nairmalyahetubhūtām`, Bh intro 6.16). Deśika rules the bare self out as the resting-support: `āśrayaśabdena pariśuddhātmasvarūpasya … vyavacchedaḥ` (TC 2.61). And chapter 12 makes the full arc explicit: self-vision leads to supreme bhakti, which reaches the Lord as the ultimate end (G 12.11, Bh 12.11).
+Two roles in one sequence, not rivals. The **self is the proximate end to be beheld** within the first hexad; the **Lord is the support the mind rests on**, and the ultimate end. You cannot rest on the bare self directly — see the deadlock (C3): craving doesn't go by sense-withdrawal alone and the senses keep dragging the mind off. Resting on the Lord burns the taint, the purified mind masters the senses, and only then is it able to behold the self. *(Bh 2.61)* Chapter 6 confirms it: holding the mind on the Lord is enjoined within the self-yoga precisely as the *cause of the mind's purity and steadiness*. *(Bh intro 6.16)* Deśika rules the bare self out as the resting-support. *(TC 2.61)* And chapter 12 makes the full arc explicit: self-vision leads to supreme bhakti, which reaches the Lord as the ultimate end. *(G 12.11; Bh 12.11)*
 
 **Q. "I do nothing at all" — does the practice teach I am not really a doer? And how can it say the self's agency is real if all action is attributed to the senses and prakṛti?**
 
-See B1 for the full treatment. The short answer: there are two kinds of doership, not one. The self's agency is real — `kartā śāstrārthavattvāt` (TC 5.9). What the contemplation sets aside is the *conditioned* form: object-directed, merit-and-demerit-generating doership produced by the body-sense bond rooted in past karma (`karmamūlendriyaprāṇasambandhakṛtam`, Bh 5.8–9), not from the self's own nature (`na svarūpaprayuktam`). The specific mechanism of the error is *ahaṃkāra* — the false identification of self with body (`ahaṃkāravimūḍhātmā kartāham iti manyate`, G 3.27). The practice is "I am not *this* actor constituted by this body and these past karmas," not "I never act."
+The full treatment is at B1; here is what the practitioner needs to hold during the meditation. There are two kinds of doership, not one. The self's agency is real. *(TC 5.9)* What the contemplation sets aside is the *conditioned* form: object-directed, merit-and-demerit-generating doership produced by the body-sense bond rooted in past karma, not from the self's own nature. *(Bh 5.8–9)* The specific mechanism of the error is *ahaṃkāra* — the false identification of self with body. *(G 3.27)* The contemplation is "I am not *this* actor constituted by this body and these past karmas," not "I never act."
 
 **Q. Equanimity seems to be both a precondition for meditation and its goal. How can you need it before you start?**
 
-See A3 and C6. The guide distinguishes two thresholds: the *entry floor* (6.7, `yogārambhayogyā avasthā`) — mind not convulsed by dualities, outwardly quiet — which is all you need to begin; and the *ideal readiness* (6.8–9) — senses conquered, equal to all persons — which the TC calls the peak of fitness the practice produces (`yogābhyāsārhātve viśiṣyate`). The four stages of C6 are precisely the ascent from one to the other. Equanimity is a waypost inside the practice, not the gate before it.
+See A3 and C6. The guide distinguishes two thresholds: the *entry floor* — mind not convulsed by dualities, outwardly quiet — which is all you need to begin *(G 6.7)*; and the *ideal readiness* — senses conquered, equal to all persons — which the TC calls the peak of fitness the practice produces. *(TC 6.9)* The four stages of C6 are precisely the ascent from one to the other. Equanimity is a waypost inside the practice, not the gate before it.
 
 **Q. My mind will not stay put. What do I actually do?**
 
-Three things together from chapter 6 — not by force. (1) Settle **gradually** by the firmly-held discriminating intellect, establish the mind in the self, think of nothing else (`śanaiḥ śanair … na kiñcid api cintayet`, G 6.25). (2) Each time it escapes, **bring it back from that exact object** — "from wherever it wanders, restrain it and lead it back to the self" (`yato yato niścarati … ātmany eva vaśaṃ nayet`, G 6.26), the lever being the self's surpassing happiness. (3) Underneath, work the two levers of B2 — *abhyāsa* (contemplating the object as a mine of excellences) and *vairāgya* (all else as a mine of faults). If the mind cannot even hold the self, step back to the Lord's qualities as the object of abhyāsa (A4, Level 2), which draws the mind more naturally.
+Three things together from chapter 6 — not by force. (1) Settle **gradually** by the firmly-held discriminating intellect, establish the mind in the self, think of nothing else. *(G 6.25)* (2) Each time it escapes, **bring it back from that exact object** — from wherever it wanders, restrain it and lead it back to the self, the lever being the self's surpassing happiness. *(G 6.26)* (3) Underneath, work the two levers of B2 — *abhyāsa* (contemplating the object as a mine of excellences) and *vairāgya* (all else as a mine of faults). If the mind cannot even hold the self, step back to the Lord's qualities as the object of abhyāsa (A4, Level 2), which draws the mind more naturally.
 
 **Q. What if I simply cannot do any of the forms of meditation described?**
 
-Chapter 12 answers this directly. Begin at the level you can genuinely access. If loving remembrance of the Lord's qualities (Level 2) is too unstable, begin with the works dedicated to Him — worship, naming, prostration (Level 3, mat-karma). If even these cannot be done with love, take up fruit-renouncing action as the Lord's worship (Level 4, karmayoga). Do not attempt a higher level without the inner quality it requires — doing the higher practice without that quality produces nothing, while doing the lower one genuinely leads to the same ultimate end through successive stages. See A4.
+Chapter 12 answers this directly. Begin at the level you can genuinely access. If loving remembrance of the Lord's qualities (Level 2) is too unstable, begin with the works dedicated to Him — worship, naming, prostration (Level 3, mat-karma). If even these cannot be done with love, take up fruit-renouncing action as the Lord's worship (Foundation, karmayoga). Do not attempt a higher level without the inner quality it requires — doing the higher practice without that quality produces nothing, while doing the lower one genuinely leads to the same ultimate end through successive stages. See A4.
 
-**Q. My sit was dull — I kept dozing — or agitated — the mind would not settle at all. Did I fail?**
+**Q. My meditation was dull — I kept dozing — or agitated — the mind would not settle at all. Did I fail?**
 
-No. What you experienced is a guṇa-state: tamas dominant (dullness, fog, inertia, heedlessness) or rajas dominant (restlessness, initiating, longing, disquiet). These are "inner weather," not verdicts on the practice. The guṇas shift dominance by turns; none is permanent (`guṇā … paryāyeṇa … vartante`, Bh 14.10). The practitioner's task is not to produce a specific quality of sit but to *recognise* what guṇa is operating and respond without being carried by it or hating it: name it, hold the witness-stance — "it is merely the guṇas operating in their own effects" (C7) — and return to the support without self-judgment. For tamas (dullness): rouse with correct posture, equalized breath, and a clear restatement of the object (C2, C4). For rajas (agitation): apply dispassion (*vairāgya*), sit *udāsīnavat*, and bring the mind back to the Lord as support (C7). See the Part E diagnostic table for the full map.
+No. What you experienced is a guṇa-state: tamas dominant (dullness, fog, inertia, heedlessness) or rajas dominant (restlessness, initiating, longing, disquiet). These are "inner weather," not verdicts on the practice. The guṇas shift dominance by turns; none is permanent. *(Bh 14.10)* The practitioner's task is not to produce a specific quality of the meditation but to *recognise* what guṇa is operating and respond without being carried by it or hating it: name it, hold the witness-stance — "it is merely the guṇas operating in their own effects" (C7) — and return to the support without self-judgment. For tamas (dullness): rouse with correct posture, equalized breath, and a clear restatement of the object (C2, C4). For rajas (agitation): apply dispassion (*vairāgya*), sit *udāsīnavat*, and bring the mind back to the Lord as support (C7). See the Part E diagnostic table for the full map.
 
 **Q. Does karmayoga itself produce self-vision? Or does the vision just "come about" through ethical practice?**
 
-Neither. Karmayoga produces the *conditions* for self-vision — specifically, a purified inner instrument (`nirmalāntaḥkaraṇa`), freed from the gross pull of accumulated past karma, calm enough to undertake seated meditation. Self-vision is then the fruit of that seated meditation (*ātmadhyāna*, the practice described in Parts C and C6) — not a byproduct of ethical action and not something that arrives passively. Rāmānuja states the sequence explicitly: "when the mind, purified by the practice of non-attached action, stands unmoving, *then* you will attain yoga, which is the beholding of the self" (`asaṅgakarmānuṣṭhānena nirmalīkṛte manasi yadā niścalā sthāsyati tadā yogam ātmāvalokanam avāpsyasi`, Bh 2.53). The "then" is strictly causal. Bh 12.11 makes the full chain explicit: karmayoga → ātmadhyāna succeeds → self seen → bhakti arises spontaneously. The seated practice of Parts C–C6 is precisely the ātmadhyāna that karmayoga makes possible — not parallel to it, but what it produces the conditions for.
+Neither. Karmayoga produces the *conditions* for self-vision — specifically, a purified inner instrument (`nirmalāntaḥkaraṇa`), freed from the gross pull of accumulated past karma, calm enough to undertake seated meditation. Self-vision is then the fruit of that seated meditation (*ātmadhyāna*, the practice described in Parts C and C6) — not a byproduct of ethical action and not something that arrives passively. Rāmānuja states the sequence explicitly: "when the mind, purified by the practice of non-attached action, stands unmoving, *then* you will attain yoga, which is the beholding of the self." *(Bh 2.53)* The "then" is strictly causal. Bh 12.11 makes the full chain explicit: karmayoga → ātmadhyāna succeeds → self seen → bhakti arises spontaneously. The seated meditation of Parts C–C6 is precisely the ātmadhyāna that karmayoga makes possible — not parallel to it, but what it produces the conditions for.
 
 ---
 
