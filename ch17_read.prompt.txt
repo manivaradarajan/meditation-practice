@@ -1,0 +1,37 @@
+Read the following two files in full before writing anything:
+- rb/zrImadgItAbhASyam-sap-002.md
+- tc/17-tAtparyacandrikA-sapta.md
+
+When you have read both, produce an extraction plan for 
+the-practice-of-meditation.md. Write the plan to 
+ch17_plan.md when done.
+
+Context for this chapter:
+Chapter 17 is selective. The guide needs only the threefold 
+tapas teaching (17.14–16): body, speech, and mind. Of these, 
+mental tapas is the priority — manaḥprasādaḥ, maunam, 
+ātmavinigrahaḥ, bhāvasaṃśuddhi. These belong in Part B 
+alongside B5.
+
+Body tapas overlaps with material already in C — include 
+only what is genuinely new relative to C1–C4. Speech tapas 
+belongs in B5's daily-life character section if it adds 
+something not already there; otherwise exclude it.
+
+The rest of chapter 17 (the three kinds of faith, 
+food preferences, sacrifice, gift-giving, austerity 
+undertaken for status or to harm others) is context 
+for the commentary's argument but is not practice 
+instruction for a beginning practitioner. Leave it out.
+
+The extraction plan should cover:
+1. What is genuinely new relative to the current document
+2. What recapitulates material already covered (and where)
+3. Precise placement within the existing A–E structure
+4. What to exclude and why
+5. Any established interpretive positions the chapter 
+   bears on
+6. Draft table rows in the two-column format, ready 
+   for edit.sh to execute
+
+Do not edit the-practice-of-meditation.md.

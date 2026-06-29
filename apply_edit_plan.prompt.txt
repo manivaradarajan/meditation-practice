@@ -1,0 +1,18 @@
+Read the filename I'm about to give you. This is an approved extraction plan 
+produced by a prior reading session.
+
+Execute it against the-practice-of-meditation.md using 
+str_replace. Work from the plan as given — do not re-read 
+the source chapter files or revise the plan's judgments.
+
+When all edits are complete:
+1. Check casing throughout the affected sections 
+   (self/Self/Lord per CLAUDE.md conventions)
+2. Check reference format (G/Bh/TC — no other formats)
+3. Check that every new left-column row is a practical 
+   instruction, not an explanation
+4. Update the bare procedure if the new material affects 
+   the sequence
+5. Add any new "if X then Y" structures to Part E
+6. Report what was changed and flag anything in the plan 
+   that could not be executed cleanly or raised a question
